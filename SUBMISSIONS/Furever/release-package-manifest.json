@@ -1,0 +1,1677 @@
+{
+  "built": "2026-11-20T08:54:16.3854084Z",
+  "files": [
+    {
+      "path": "CREDITS.md",
+      "sha256": "5735eebcc10a8126a3b9ee22986a5abeb6936b120f4e83629e88c911842ea2e2",
+      "bytes": 2054
+    },
+    {
+      "path": "READ ME FIRST.txt",
+      "sha256": "92d28fb9a7358bebf159a42750920dcdc62d6f761b5e9b89c86112ec67dc35a6",
+      "bytes": 2757
+    },
+    {
+      "path": "Run Furever.exe",
+      "sha256": "309f53baac6b1d849ad89709e4c64ff90b4b571d5ce3fceeb60bb66160872d86",
+      "bytes": 14336
+    },
+    {
+      "path": "Setup.exe",
+      "sha256": "309f53baac6b1d849ad89709e4c64ff90b4b571d5ce3fceeb60bb66160872d86",
+      "bytes": 14336
+    },
+    {
+      "path": "Stop Furever.exe",
+      "sha256": "309f53baac6b1d849ad89709e4c64ff90b4b571d5ce3fceeb60bb66160872d86",
+      "bytes": 14336
+    },
+    {
+      "path": "app/AGENTS.md",
+      "sha256": "3587fd52a4c4ebf8292818116c664f96b899bef6f89756340a2832ae9b577f10",
+      "bytes": 3167
+    },
+    {
+      "path": "app/DATASET_CARD.md",
+      "sha256": "f01dfd2ed998553ce3cb065c399c6178cacbfe8342b0bd6731865490bdc190b5",
+      "bytes": 3181
+    },
+    {
+      "path": "app/HARDWARE_BASELINE.md",
+      "sha256": "75cd7e7754cf46e628f99f9d005b1cf9c8b341c22496b2e09b03f15b6efc922d",
+      "bytes": 2752
+    },
+    {
+      "path": "app/KNOWN_LIMITATIONS.md",
+      "sha256": "87cfea76709d349036bdc674c3a0d4aec55fcbbc77507c9af6e2c234b2d47e63",
+      "bytes": 5101
+    },
+    {
+      "path": "app/MODEL_CARD.md",
+      "sha256": "28f296233b863620449e477d2bce424a6d4c7c3fb236910c862ea3b0037c1a83",
+      "bytes": 10059
+    },
+    {
+      "path": "app/PROJECT_PLAN.md",
+      "sha256": "8de78d6b0e010a5ddac2929fccf8e83c0ace462ad5a6bc2cffc27a05588c397e",
+      "bytes": 22955
+    },
+    {
+      "path": "app/PROJECT_STATE.md",
+      "sha256": "db9bd670e21460071f766a4855406e9832ffeb0a2ecf3fbcc66b39b96faef4bd",
+      "bytes": 107417
+    },
+    {
+      "path": "app/backend/alembic.ini",
+      "sha256": "8a70641ffa66bb1c228e16a62d8b7a2111810888819c9c662c17ea72e2d70b49",
+      "bytes": 5157
+    },
+    {
+      "path": "app/backend/pyproject.toml",
+      "sha256": "f969bb880b9d1193cab0b95afbc1b788d1f6f4d02ef6c9381655452902d4b0c9",
+      "bytes": 4577
+    },
+    {
+      "path": "app/backend/alembic/env.py",
+      "sha256": "851fe9d7b4bfaa18d3c15d0d74993a52bb1598d6884ab1989d71358b12986fe1",
+      "bytes": 2659
+    },
+    {
+      "path": "app/backend/alembic/README",
+      "sha256": "31595cf53626af9ed16e15c44fa43183209cc163fbc3ebcb904b22ac436a8884",
+      "bytes": 38
+    },
+    {
+      "path": "app/backend/alembic/script.py.mako",
+      "sha256": "a60ec52443699fdc2aec93254f06dfdcdfb7f9a5fc7432b7a7e12b9c253713db",
+      "bytes": 732
+    },
+    {
+      "path": "app/backend/alembic/versions/1d8c4a2e6f9b_create_medications_table.py",
+      "sha256": "e3fd52f5fa06473fed2131c66230e902b2f2a5b702449ec5054a4273cb5f590c",
+      "bytes": 2564
+    },
+    {
+      "path": "app/backend/alembic/versions/4c8f2a9e6d1b_create_document_scan_tables.py",
+      "sha256": "7df58c2a7ea0c818eea2b7ef4a29a2f70818aae8857423394329afd78326592e",
+      "bytes": 2684
+    },
+    {
+      "path": "app/backend/alembic/versions/5fdd28feb7ee_add_vet_location_cache_tables.py",
+      "sha256": "a39882c7bfce42300cbec893b42614f31147b49b954fe4e63de19da6469b9b9a",
+      "bytes": 1536
+    },
+    {
+      "path": "app/backend/alembic/versions/6b2d8e4a0f3c_create_assessments_table.py",
+      "sha256": "90880e67f9931cb6ebc62bc27c9c78556a4b8fd28faf6067e1cb489798c6d28e",
+      "bytes": 1853
+    },
+    {
+      "path": "app/backend/alembic/versions/7a1c9f3d5b2e_create_dogs_table.py",
+      "sha256": "861c9e753d89e02cc167a87475cb190e8bf7c73d80f9cbf2391d251378cb4944",
+      "bytes": 1478
+    },
+    {
+      "path": "app/backend/alembic/versions/8f4d2c6a1e9b_add_visit_id_to_extractions.py",
+      "sha256": "c12a192f7e24d1d12f546cb7825820bb38d7fd4aff57bea34926cd309024dfd9",
+      "bytes": 1219
+    },
+    {
+      "path": "app/backend/alembic/versions/9f3e5d7b1c2a_create_visit_tables.py",
+      "sha256": "62e0d5ba690999dcde810f3e950704367272c6cbf8c961e8e2ce7958a1dee7bc",
+      "bytes": 4210
+    },
+    {
+      "path": "app/backend/alembic/versions/a1b2c3d4e5f6_add_private_assistant_checks.py",
+      "sha256": "eb948f45c8c42ccef619a3fcbca42a87922edaee6f27654e76568dce3b90ac13",
+      "bytes": 1773
+    },
+    {
+      "path": "app/backend/alembic/versions/a1b2c3d4e5f6_create_mood_entries_table.py",
+      "sha256": "72545f662bc1d21cea61ee1f842f1127128d95fe45488b4fd7bfe19e8c9aba3c",
+      "bytes": 1365
+    },
+    {
+      "path": "app/backend/alembic/versions/a6b7c8d9e0f1_add_registry_governance.py",
+      "sha256": "f8cd6c02ebbc9845e36e1578b214e5f5cf7fd1d368b7390456355c27ec57298c",
+      "bytes": 2417
+    },
+    {
+      "path": "app/backend/alembic/versions/a7b8c9d0e1f2_add_owner_accounts_and_private_dogs.py",
+      "sha256": "ce2a2d186130ec0156dae390be5f39d66b40b26a4fef5aa90edf4dd1eecf5dc0",
+      "bytes": 7181
+    },
+    {
+      "path": "app/backend/alembic/versions/b1c2d3e4f5a6_add_registry_followers_and_naming.py",
+      "sha256": "b6eef6a4460998c4603701f5f4d9411e0c89c72422ef021d0a4b5190e782edc3",
+      "bytes": 3524
+    },
+    {
+      "path": "app/backend/alembic/versions/b7e3d9f2a1c4_create_extractions_table.py",
+      "sha256": "96b42532ab60c79bcc834d84e2376d69ec6f561c16f05de842e4fe83c40d8c08",
+      "bytes": 1501
+    },
+    {
+      "path": "app/backend/alembic/versions/b8c9d0e1f2a3_add_registry_descriptor_version.py",
+      "sha256": "da06e7e56b4786e2349391d727e4f1631cde416cbb1f1980cbb751b9d69defd2",
+      "bytes": 465
+    },
+    {
+      "path": "app/backend/alembic/versions/c05eaefd4197_baseline_empty_schema.py",
+      "sha256": "88b9147b5f6b93f5af0d128f4ca5db61468f2a0487ed8f9d253eefd3a32f137a",
+      "bytes": 549
+    },
+    {
+      "path": "app/backend/alembic/versions/c1d2e3f4a5b6_add_private_passport_records.py",
+      "sha256": "3dc26108e3179e067f4ca84112b3f05d5228d2eb943eab99802d5dbda2fb0cb4",
+      "bytes": 2409
+    },
+    {
+      "path": "app/backend/alembic/versions/c7e4a1b2d3f0_add_registry_photo_embeddings.py",
+      "sha256": "3944e6d044f144311b8d137b355e3113a284edf0cdee48a47b90620b8a96b928",
+      "bytes": 408
+    },
+    {
+      "path": "app/backend/alembic/versions/c8d9e0f1a2b3_add_private_photo_analysis_provenance.py",
+      "sha256": "90d00001b062df7d11b09db30fdc7e30dc83d27e45c4002b49de67a6dbd348f8",
+      "bytes": 1556
+    },
+    {
+      "path": "app/backend/alembic/versions/c9d0e1f2a3b4_merge_governance_and_descriptor_heads.py",
+      "sha256": "29f4c66410370f9791494b95840809dcaada3770dc4d843424a926a1718a4ecc",
+      "bytes": 369
+    },
+    {
+      "path": "app/backend/alembic/versions/d1f4a8c2e6b0_create_shared_registry.py",
+      "sha256": "b877e8e3bd59432d33f6f6f9c3ef70060854820eba6256ee7a2ee58fe1a5823e",
+      "bytes": 8096
+    },
+    {
+      "path": "app/backend/alembic/versions/d2e3f4a5b6c7_add_registry_assistant_checks.py",
+      "sha256": "7367cdabebbb879c998ea5f704ffeca1c9c25b8087e2beb56341a96cd8b39ca3",
+      "bytes": 1922
+    },
+    {
+      "path": "app/backend/alembic/versions/d9e0f1a2b3c4_add_pet_dog_mood_entries.py",
+      "sha256": "932c1e9847fe1e379d2fa391a6839aeed453d13da6d413ace8596d63460cafee",
+      "bytes": 1575
+    },
+    {
+      "path": "app/backend/alembic/versions/e0f1a2b3c4d5_add_private_veterinary_access_and_records.py",
+      "sha256": "ce870cf4179c0fb814587ef8ca367c0808e8895767b1f6c4e506490ce9af93f3",
+      "bytes": 3958
+    },
+    {
+      "path": "app/backend/alembic/versions/e5a7c3d9f1b4_create_veterinarian_tables.py",
+      "sha256": "f1fd1281fd5bb62759c361f5fbde2977ac5b261ad1deebec8fadded183e5caf1",
+      "bytes": 5091
+    },
+    {
+      "path": "app/backend/alembic/versions/e7f8a9b0c1d2_add_lost_dog_cases.py",
+      "sha256": "08d5faa3f65078b0e72a26f6527b8c9f05b2124f8d4458468b37d60b9c284b37",
+      "bytes": 2536
+    },
+    {
+      "path": "app/backend/alembic/versions/e8f1b2c3d4a5_add_human_match_review.py",
+      "sha256": "55ce45663bac66a71a9a99836460187478f5e0d62a6a2f0c4059cfecfb6e761f",
+      "bytes": 4191
+    },
+    {
+      "path": "app/backend/alembic/versions/f0a1b2c3d4e5_add_private_photo_identity_checks.py",
+      "sha256": "44e2a47ddffa67eed2ab757ed2aa00e63e13c493c301d311e7dd7df2b1fb7c9d",
+      "bytes": 1620
+    },
+    {
+      "path": "app/backend/alembic/versions/f1a2b3c4d5e6_add_registry_health_observations.py",
+      "sha256": "3b68f5b7925c2b58dba1fd5a168cecb164e4308b3cbb03958747f9435a7b5a3c",
+      "bytes": 4324
+    },
+    {
+      "path": "app/backend/alembic/versions/f2b6d0a4c8e1_merge_registry_and_mood_heads.py",
+      "sha256": "3b462afea6f5e5ba9367a29971b9c7d425937763c99be14bf1c63d03711aae55",
+      "bytes": 361
+    },
+    {
+      "path": "app/backend/alembic/versions/f8a9b0c1d2e3_add_found_reports_and_notifications.py",
+      "sha256": "1a199c9436487ff753b42def81b0e187774b7b1c58fa5a13021ca0176729bdd5",
+      "bytes": 3554
+    },
+    {
+      "path": "app/backend/app/__init__.py",
+      "sha256": "d8369d08b20ccd2b6aa404b5d4925c92c418c439c233e0f647227f459d94792e",
+      "bytes": 35
+    },
+    {
+      "path": "app/backend/app/config.py",
+      "sha256": "2ec3dfe7cf61520a9540b6c4a72649c38bdf159253b7b34e088b36fa15adc2ce",
+      "bytes": 12513
+    },
+    {
+      "path": "app/backend/app/logging_config.py",
+      "sha256": "af27d3839c82f7c6a82b2f1f6005d76f78e6aec314badf24118170c6960dcbce",
+      "bytes": 1259
+    },
+    {
+      "path": "app/backend/app/main.py",
+      "sha256": "d5f8a2fa3c346b17038374e1404124fabc586d59e8d2841d5cded1a50e433154",
+      "bytes": 7350
+    },
+    {
+      "path": "app/backend/app/observability.py",
+      "sha256": "4f8614f5b304bd4bfbe0b028d7136732c6d79752530197001d6fcc21aeacf72a",
+      "bytes": 1067
+    },
+    {
+      "path": "app/backend/app/accounts/__init__.py",
+      "sha256": "2006e3b7775f6475a3f833a36fa9eb3670a793e2ea69fc0f6ed10617e2602616",
+      "bytes": 773
+    },
+    {
+      "path": "app/backend/app/accounts/models.py",
+      "sha256": "32e06e78955ce3ab45c5dca3cf0a0cb7a0530f3f556366c36ea18b1350c0e716",
+      "bytes": 8174
+    },
+    {
+      "path": "app/backend/app/accounts/schemas.py",
+      "sha256": "a0009d8e651d280fcb5b011abae99eda98df0ad6e94dc3429726093ca55d243b",
+      "bytes": 4062
+    },
+    {
+      "path": "app/backend/app/accounts/storage.py",
+      "sha256": "9000ed5447efc65825ba28dd791b5d475760dfd1bf45e6943ad8047da2e5676f",
+      "bytes": 2781
+    },
+    {
+      "path": "app/backend/app/api/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "app/backend/app/api/analysis.py",
+      "sha256": "4843e06d64ce46e5222aa94ef59aa338711201156eecc86d53f224596c0fc321",
+      "bytes": 7260
+    },
+    {
+      "path": "app/backend/app/api/assessments.py",
+      "sha256": "8e270552e98bfdfe893dd6ad820f0aa0141e2d595b7c75e1f841789cbef57a04",
+      "bytes": 2830
+    },
+    {
+      "path": "app/backend/app/api/dogs.py",
+      "sha256": "a49ebe490bac653a8a3729f85b9117de3b1cc930a95c3878d69bb515cd8514b3",
+      "bytes": 8164
+    },
+    {
+      "path": "app/backend/app/api/extractions.py",
+      "sha256": "1a5743f77b6e3e4b61546a191d8763508f20b2ad1676475503bb6b359a4af653",
+      "bytes": 7377
+    },
+    {
+      "path": "app/backend/app/api/governance.py",
+      "sha256": "2074a3a58765cd413d6c0e6232bd5e6b20da284574dec8c5854cdf647f32c600",
+      "bytes": 2729
+    },
+    {
+      "path": "app/backend/app/api/health.py",
+      "sha256": "d8aeafc97713300b294fbf56bf43dcbcea7512730d9080a3e14963edf7e02413",
+      "bytes": 2469
+    },
+    {
+      "path": "app/backend/app/api/integration.py",
+      "sha256": "875b75dcd0c12f2b9e591caaa74fbf9a049c28507320fed02b79db6ce2d60926",
+      "bytes": 1963
+    },
+    {
+      "path": "app/backend/app/api/lost_found.py",
+      "sha256": "47c78f50ca3e8767c485b48df1f3cb0996dd0bbc6d9df3fe9711e368cd0e7c7a",
+      "bytes": 5664
+    },
+    {
+      "path": "app/backend/app/api/medications.py",
+      "sha256": "f259c730cbaf4f96c5c9e0a13e9f669c6ec4acfee54a68d6e24da92f60fad85a",
+      "bytes": 10470
+    },
+    {
+      "path": "app/backend/app/api/moods.py",
+      "sha256": "d43c719a7504e8658aec9f2723d987451d42b29c0a51507b6ff19c4e48b50ef8",
+      "bytes": 2659
+    },
+    {
+      "path": "app/backend/app/api/owners.py",
+      "sha256": "8e30062e421a6753deb7e80bbdc1b4778cafca262075799740f6b5b90b0f0987",
+      "bytes": 43965
+    },
+    {
+      "path": "app/backend/app/api/private_veterinarians.py",
+      "sha256": "94db89c5d7ef6a43f1f58fa8f5b4557245742f193e82212a897fa940a9d1bb7b",
+      "bytes": 15588
+    },
+    {
+      "path": "app/backend/app/api/progress.py",
+      "sha256": "218c7c4fb4970a9ab3ffda00e4156c681dc3b844aebe3e1b9c99edb80babbc81",
+      "bytes": 638
+    },
+    {
+      "path": "app/backend/app/api/registry.py",
+      "sha256": "2d097fb18d01dfd387486eb688a0cfee64bc072e04008f3b030dee951426770b",
+      "bytes": 44842
+    },
+    {
+      "path": "app/backend/app/api/scans.py",
+      "sha256": "ef9237c3e192fcf0e870ee6c60eeee68bbbced63d5705fb6ae43dd0def15292e",
+      "bytes": 9304
+    },
+    {
+      "path": "app/backend/app/api/triage.py",
+      "sha256": "0ad8aecea98f1bd6303442b1c42536353df79c49f0e49957ac4e67dfc7a5dccc",
+      "bytes": 20678
+    },
+    {
+      "path": "app/backend/app/api/vet.py",
+      "sha256": "9656ed7dc697599d8b42f8ff86b54282d57cab5b0b434eeadb2b7e23d4363f58",
+      "bytes": 3182
+    },
+    {
+      "path": "app/backend/app/api/veterinarians.py",
+      "sha256": "b3dcd6ae41dddb7fd77c7e436fcd882ebf173481a3886c08e748c4f9ea063de2",
+      "bytes": 13550
+    },
+    {
+      "path": "app/backend/app/api/visits.py",
+      "sha256": "c84e8a1e57ace50a2e3f52c74a3f98a56c4233ca4aeeed9d903e09369b4a31b7",
+      "bytes": 14624
+    },
+    {
+      "path": "app/backend/app/assessments/__init__.py",
+      "sha256": "9702bd0a0bc48fb99414be5ba957ea0377eba828aa4c94647fee2e23d14a8a22",
+      "bytes": 127
+    },
+    {
+      "path": "app/backend/app/assessments/context.py",
+      "sha256": "8b8b1df1cb1a96b489b9e381a583d9aa830b6dc42386e9c9675920b953a5b49b",
+      "bytes": 12885
+    },
+    {
+      "path": "app/backend/app/assessments/models.py",
+      "sha256": "017553aba46b252076f6c5af05dd3688d542a8322c73cf5cd3db4edd2ae58164",
+      "bytes": 4875
+    },
+    {
+      "path": "app/backend/app/assessments/schemas.py",
+      "sha256": "665a544c70e18d3ce55f8e21d64fe11c5365374cfe3e131e894e7fcebe2fa9da",
+      "bytes": 847
+    },
+    {
+      "path": "app/backend/app/cv/__init__.py",
+      "sha256": "ec0bccb77a0dd08bc3e78cf62d0cf2ed5f3d78f4baf22c3ff96ca0b80776f95a",
+      "bytes": 314
+    },
+    {
+      "path": "app/backend/app/cv/breed_classifier.py",
+      "sha256": "536594a081ed7b6b8412ee5c88fbde1465a8ee2d33c08c18b274d9811e272c34",
+      "bytes": 5346
+    },
+    {
+      "path": "app/backend/app/cv/breed_decision.py",
+      "sha256": "9768403d671012bd94ea2b676cc470adfaa3493ffa14f7d7248d58d7359cba2c",
+      "bytes": 7645
+    },
+    {
+      "path": "app/backend/app/cv/coat.py",
+      "sha256": "48384ef9c7a29661caa0cb0da38626b03a660e33e48c6271ef3c2424e86e883b",
+      "bytes": 8367
+    },
+    {
+      "path": "app/backend/app/cv/coco.py",
+      "sha256": "e5532d2eb7a8065193d03ece0a1be488b6612679636a9251a3bf74789e760c05",
+      "bytes": 1981
+    },
+    {
+      "path": "app/backend/app/cv/colour.py",
+      "sha256": "6b095e185cddf3b479fd2b20d3e2888a13a741febcc435189d4c7c721eef3ef7",
+      "bytes": 11444
+    },
+    {
+      "path": "app/backend/app/cv/contour_features.py",
+      "sha256": "633c13b86c2908ee603476490a7728ca0875a91538a3ecd4c7e44b434ad1a2fa",
+      "bytes": 9035
+    },
+    {
+      "path": "app/backend/app/cv/crops.py",
+      "sha256": "83e72b0abac8ae353debb9487e3188cb45545fb44838fd989ae0ae7ec3391bb8",
+      "bytes": 3481
+    },
+    {
+      "path": "app/backend/app/cv/depth.py",
+      "sha256": "2f4a2715de7a637ffd78f106845bc905fbba82361e13b440b5c5aa1655a4f1c5",
+      "bytes": 6739
+    },
+    {
+      "path": "app/backend/app/cv/detector.py",
+      "sha256": "5186250d3e3bfa6fa9aac9871c93bd9819f508aeceb0de6c85fd7b30b9c8734b",
+      "bytes": 4398
+    },
+    {
+      "path": "app/backend/app/cv/energy.py",
+      "sha256": "bd28dbed4330dbd1e9d42b9fb06385e4cd3712414f768cb360f4c8a4716208c6",
+      "bytes": 1026
+    },
+    {
+      "path": "app/backend/app/cv/feature_vector.py",
+      "sha256": "b46e3221a7cf74ddc51d1b2b252fcced1cebc941db1fc5849e15bc343ceb58da",
+      "bytes": 5084
+    },
+    {
+      "path": "app/backend/app/cv/geometry.py",
+      "sha256": "848786d803f80d0608e7bb50dd628d9160aa178e9109bc5560b3116313c5364f",
+      "bytes": 3168
+    },
+    {
+      "path": "app/backend/app/cv/health_screening.py",
+      "sha256": "3cb6b0a1eb72815812cd5f8ec72d0c5ee8ab607b2a185eb499cf3c604417de97",
+      "bytes": 1859
+    },
+    {
+      "path": "app/backend/app/cv/masks.py",
+      "sha256": "693542efdc2e13e9ca0b9092f43060b973d324a280391d1ebb447df897333a5f",
+      "bytes": 8371
+    },
+    {
+      "path": "app/backend/app/cv/morphometrics.py",
+      "sha256": "a3d46d04bf9bf0f082d8bb3ec8e0578b689310e5bef48e7b4bd0e983f479656a",
+      "bytes": 14528
+    },
+    {
+      "path": "app/backend/app/cv/pattern.py",
+      "sha256": "3a5661a3fe88b2b9d1a3e9aef2635534288d668c5e912a2df1c69f828d24dd5c",
+      "bytes": 10525
+    },
+    {
+      "path": "app/backend/app/cv/pose.py",
+      "sha256": "6d5ef464a072705d8613fd6650f654c739e487f5c9be457ef4d92a7a4ca3b8b0",
+      "bytes": 7771
+    },
+    {
+      "path": "app/backend/app/cv/segmenter.py",
+      "sha256": "fa13e3d8a796054ea347b7865d6a87c92d3eccf52b43d13df670e34bcbf85617",
+      "bytes": 3664
+    },
+    {
+      "path": "app/backend/app/cv/subject.py",
+      "sha256": "3efe43fcc001d3e70227ce2554fe2543bbb4c4c28b4ab66d6594ab08c4ca37e7",
+      "bytes": 3624
+    },
+    {
+      "path": "app/backend/app/cv/view_posture.py",
+      "sha256": "040575d7e6736b2ed146644bb0ed0c3ac392203e1a2f2d4ab29953857a5fa83e",
+      "bytes": 9146
+    },
+    {
+      "path": "app/backend/app/db/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "app/backend/app/db/base.py",
+      "sha256": "7989b4f0f2717fadffbe5fe27bf7b883fb580e11375e1ec593bafdf5ea43bc30",
+      "bytes": 1100
+    },
+    {
+      "path": "app/backend/app/db/session.py",
+      "sha256": "ac57bb63e8a0790230a918f3ce92f5e1efa71c0716ba7f085a9315a2bca466d0",
+      "bytes": 398
+    },
+    {
+      "path": "app/backend/app/dogs/__init__.py",
+      "sha256": "964b4405424721371dbbfe0f2e3d07580ef1b5b8fe4fc7fcbd0bb0a46c10cb40",
+      "bytes": 167
+    },
+    {
+      "path": "app/backend/app/dogs/models.py",
+      "sha256": "1d9cc9a07876eac1356b000e8b7eb2ab30e05ba459ab2ccc1a50d74c9097486d",
+      "bytes": 2181
+    },
+    {
+      "path": "app/backend/app/dogs/schemas.py",
+      "sha256": "cb6b3de635b807ef0e30c21292903711b0ff442ea28ca1eeb7cdc493f58a5d20",
+      "bytes": 1698
+    },
+    {
+      "path": "app/backend/app/dogs/security.py",
+      "sha256": "83422dc8c802088b8b8059476871bc1e499885592afda62eb19849c7a18f1be1",
+      "bytes": 4464
+    },
+    {
+      "path": "app/backend/app/extractions/__init__.py",
+      "sha256": "238eb758adc25f182fd5de8ad292bd1dee8151061af1ae2abf0ab4a2444192a9",
+      "bytes": 193
+    },
+    {
+      "path": "app/backend/app/extractions/extractor.py",
+      "sha256": "3725d065a0f6a55f68756c11b5a4b3e45f10b784cf73f323db611ee1346be389",
+      "bytes": 14799
+    },
+    {
+      "path": "app/backend/app/extractions/models.py",
+      "sha256": "b4268bd41b13d39bd50129c903f56ec8c223c7f8b40e936cee0d3588d9cb5bcc",
+      "bytes": 1956
+    },
+    {
+      "path": "app/backend/app/extractions/save.py",
+      "sha256": "9225a57dde0165514129fea2fdca623fff2f372e56db5b935f50ed7dd05d3d13",
+      "bytes": 11421
+    },
+    {
+      "path": "app/backend/app/extractions/schemas.py",
+      "sha256": "11c2275d05eeef88732830a39bfa4c9af9160a41594bf4c4d319d5e74c674b7a",
+      "bytes": 3368
+    },
+    {
+      "path": "app/backend/app/imaging/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "app/backend/app/imaging/metrics.py",
+      "sha256": "ccb55dd51698d5c3853aa6bac24e9967be48ec6dc614010090f97c5e77ae7c65",
+      "bytes": 9709
+    },
+    {
+      "path": "app/backend/app/imaging/normalize.py",
+      "sha256": "85d162195beb3c142d7629fce3456555d6b4b6f1e13a2bb7ea679c841cc17953",
+      "bytes": 4960
+    },
+    {
+      "path": "app/backend/app/imaging/thresholds.py",
+      "sha256": "39bc48d1e7fc1c22e7f10340e8248cb8180ef7f1dc187a7a017e851527cc74ad",
+      "bytes": 15550
+    },
+    {
+      "path": "app/backend/app/imaging/validation.py",
+      "sha256": "cf3ed6a9835f2b7f16b9160bd51934c88a9d31db13e4bbdd56ae63e714a9dba6",
+      "bytes": 6422
+    },
+    {
+      "path": "app/backend/app/llm/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "app/backend/app/llm/client.py",
+      "sha256": "49598af82ff909f064d4364c2804ae9e511e55482c479cccef4a8c129375a97a",
+      "bytes": 6128
+    },
+    {
+      "path": "app/backend/app/llm/guard.py",
+      "sha256": "52865018fd9782f14febd4fe908deace98a8caea01c77c9c6f9e7b0c33424f69",
+      "bytes": 5075
+    },
+    {
+      "path": "app/backend/app/medications/__init__.py",
+      "sha256": "d8dd5b853dd3bf2616a2f46b74e1e6764a7d92e8ca7320979532178332df0e26",
+      "bytes": 179
+    },
+    {
+      "path": "app/backend/app/medications/models.py",
+      "sha256": "147d7b7edeaff3f9cd8bd27b346b69efd461e317e6f5ccfdd6c38003891570aa",
+      "bytes": 3965
+    },
+    {
+      "path": "app/backend/app/medications/schemas.py",
+      "sha256": "fded56ffe4ff823b9115f7a0b34a015198b98233a4f3a8f8c3fec6ecace14137",
+      "bytes": 4393
+    },
+    {
+      "path": "app/backend/app/moods/__init__.py",
+      "sha256": "f7b402265d7aba21da1380c225b833cf97c7842b78db4eec92c4a294fcdff7dd",
+      "bytes": 232
+    },
+    {
+      "path": "app/backend/app/moods/models.py",
+      "sha256": "07d2f8c9929f1e16b4e594dbea64115ab189e640e136bf06f45a463b2c7a150d",
+      "bytes": 2977
+    },
+    {
+      "path": "app/backend/app/moods/schemas.py",
+      "sha256": "ec1685a201e97c4976f61e761aeb09b25dc954a6b1db70a71d433c108f07af84",
+      "bytes": 1994
+    },
+    {
+      "path": "app/backend/app/pipeline/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "app/backend/app/pipeline/base.py",
+      "sha256": "143cc079a314f2a5c3cb630199147a19a8159ba4f60a39d8f6266fe8ec031ef9",
+      "bytes": 3618
+    },
+    {
+      "path": "app/backend/app/pipeline/context.py",
+      "sha256": "6367e7bf37e9535b7470ff8cca291ff414f2e4a32857cc4fdea30bca73777e25",
+      "bytes": 2776
+    },
+    {
+      "path": "app/backend/app/pipeline/model_manager.py",
+      "sha256": "dfa7e473e3440a5ed6265a121a72c2dcd9a452807bbce533e70e00551ad25c59",
+      "bytes": 7808
+    },
+    {
+      "path": "app/backend/app/pipeline/progress.py",
+      "sha256": "2cd26e5fd19e077c01d3e0253eabfeb56bfa4e8d7112fff0aa2fa74b987b7690",
+      "bytes": 2710
+    },
+    {
+      "path": "app/backend/app/pipeline/runner.py",
+      "sha256": "3edd4b9d1d7bcce6ca23a43e15ba43425435ffa73ae3a4a3fefb87ca96c934e0",
+      "bytes": 3346
+    },
+    {
+      "path": "app/backend/app/pipeline/stages/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "app/backend/app/pipeline/stages/appearance.py",
+      "sha256": "e8e11849ce8a9b23713ec4ad16c5f1b1edf6bde866c7f6be0d59e41541e6ce36",
+      "bytes": 4039
+    },
+    {
+      "path": "app/backend/app/pipeline/stages/breed.py",
+      "sha256": "58ae1f119a32d0d5faca9feaf8c5557a4a7cc03eaf40b930ca54d4633c4976a9",
+      "bytes": 4013
+    },
+    {
+      "path": "app/backend/app/pipeline/stages/depth.py",
+      "sha256": "342fd62f95ed849590a064e08a50e05442582edbbf9d66c36f184a03a8c3ae8f",
+      "bytes": 3376
+    },
+    {
+      "path": "app/backend/app/pipeline/stages/detection.py",
+      "sha256": "0f03399180897565eea9fd59010519ec1e65717e846d4bddcbebca2aeffbb139",
+      "bytes": 9505
+    },
+    {
+      "path": "app/backend/app/pipeline/stages/health_screening.py",
+      "sha256": "e2f62a1507499386ee44d8d229aefb53f08e906c7147bffdfdb6e95448dddbda",
+      "bytes": 3697
+    },
+    {
+      "path": "app/backend/app/pipeline/stages/pose.py",
+      "sha256": "0d1443b407cd8e4e6d464df7b04cf1c86df9bea8a202f2d4f6cf45b967f2d65e",
+      "bytes": 6533
+    },
+    {
+      "path": "app/backend/app/pipeline/stages/quality.py",
+      "sha256": "eb661dc79a20c3b42e5531c09b15857f2afbd122569d8a2333796aaecd260f94",
+      "bytes": 4174
+    },
+    {
+      "path": "app/backend/app/pipeline/stages/segmentation.py",
+      "sha256": "7d863efe5484c1e37b4dece68be6772d7bd352b5cff7f4db7955c86daa2a0323",
+      "bytes": 6398
+    },
+    {
+      "path": "app/backend/app/pipeline/stages/subject_quality.py",
+      "sha256": "0c950dafa293b3dc1b15faf1e56a291a943a72feace0583c35ab3d48c425e661",
+      "bytes": 5933
+    },
+    {
+      "path": "app/backend/app/registry/__init__.py",
+      "sha256": "49c08d78a82c64f51a95b0ca5b1da31c4564e402a3a9abb87cc6fe870ecadd11",
+      "bytes": 1141
+    },
+    {
+      "path": "app/backend/app/registry/escalation.py",
+      "sha256": "06c443b204cefa1a6e07400fd018e2e5e3089ed9d56c149b46d45b66e0267ea8",
+      "bytes": 6595
+    },
+    {
+      "path": "app/backend/app/registry/governance.py",
+      "sha256": "c65173f9be4358bff7cdac7263cfe0ef0ff15eb35ba3aff4c0902239e03b81d8",
+      "bytes": 8390
+    },
+    {
+      "path": "app/backend/app/registry/matching.py",
+      "sha256": "4ee017ec55d8139fc9a12230d0d3a1c819721af1cf0486bd054882e8c3591e63",
+      "bytes": 8719
+    },
+    {
+      "path": "app/backend/app/registry/models.py",
+      "sha256": "8896d14158d01b937354355e1c9321d016e1be0b88f3a8cf678a3b6c7665b5b2",
+      "bytes": 20240
+    },
+    {
+      "path": "app/backend/app/registry/repository.py",
+      "sha256": "90923bb007dc4de0479fdea8845027ca58dbfcc8fd3f8c20503778871d137816",
+      "bytes": 14285
+    },
+    {
+      "path": "app/backend/app/registry/schemas.py",
+      "sha256": "cd1ff0017853329c76f09a8d899837578bd61f876fccbc2e35d99035c3b68e6a",
+      "bytes": 6343
+    },
+    {
+      "path": "app/backend/app/registry/storage.py",
+      "sha256": "aa82d458a9406d3e782e6a91ca429ef4b82edfed658ac953a748f1b7dae34f6f",
+      "bytes": 5472
+    },
+    {
+      "path": "app/backend/app/scans/__init__.py",
+      "sha256": "893039025dcda2b08f135dd10d354008bb0d867b9d187f34c406aa16351b23a4",
+      "bytes": 368
+    },
+    {
+      "path": "app/backend/app/scans/models.py",
+      "sha256": "8f24acc090b27fad88f59e772fa50282d49759f3e9cc092534618adf21ad24b4",
+      "bytes": 2967
+    },
+    {
+      "path": "app/backend/app/scans/ocr.py",
+      "sha256": "164dbb283617314a7f3e136860af671d8d9c7d5853f5b1639944cc5b6b9796e7",
+      "bytes": 4693
+    },
+    {
+      "path": "app/backend/app/scans/schemas.py",
+      "sha256": "3f885fe5f20c6e352439def6e16cfb1d80a0331c9221a84150abae9f89c3f4dd",
+      "bytes": 897
+    },
+    {
+      "path": "app/backend/app/scans/storage.py",
+      "sha256": "2c5f4a96bca1acca54c9e2fe153d96c2afa95909d7bb5b3c33a7fe413e4030ea",
+      "bytes": 1105
+    },
+    {
+      "path": "app/backend/app/schemas/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "app/backend/app/schemas/evidence.py",
+      "sha256": "6b4ee1630f56ef7b1876dce819a4b5851691f558deb8f0bd3ebc0c519dc7747b",
+      "bytes": 16564
+    },
+    {
+      "path": "app/backend/app/schemas/triage.py",
+      "sha256": "ece9070e68594cf155289131db861a8b73d4c50919a8df3e9b684382f74ecc2d",
+      "bytes": 7266
+    },
+    {
+      "path": "app/backend/app/schemas/verification.py",
+      "sha256": "1ed8e4b5cf3d4a859f12c8e1f3c21dde46f64e845d68a48095283de1de14e8be",
+      "bytes": 1728
+    },
+    {
+      "path": "app/backend/app/schemas/vet.py",
+      "sha256": "38fac3268f355568f8abd45cff2309df4c3f62445851e849106396b26666a5cd",
+      "bytes": 1436
+    },
+    {
+      "path": "app/backend/app/services/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "app/backend/app/services/analysis_service.py",
+      "sha256": "b1a7463c3369e6f28e1f3b69afd4c4b11cbde6f48e0046ec6861d5aa7c519b3e",
+      "bytes": 11880
+    },
+    {
+      "path": "app/backend/app/services/triage_service.py",
+      "sha256": "2542b2ef295c0282bc261266924f0a2c427d9161320b6417f9a6bfa40719f081",
+      "bytes": 8898
+    },
+    {
+      "path": "app/backend/app/storage/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "app/backend/app/storage/session_store.py",
+      "sha256": "8bac70b8e36705434f6d6b5e82176577ee7f8cf102a2b366a4ddc2e6117098e4",
+      "bytes": 7133
+    },
+    {
+      "path": "app/backend/app/triage/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "app/backend/app/triage/assessment.py",
+      "sha256": "2a915847e32f91031b3457bfef42a07a50f1ba44f79668332c513180055c3172",
+      "bytes": 20572
+    },
+    {
+      "path": "app/backend/app/triage/breed_context.py",
+      "sha256": "783a87b7e453f488c96df41a691945defa6d380b101934bd8a60866b9a06bb98",
+      "bytes": 1230
+    },
+    {
+      "path": "app/backend/app/triage/conditions.py",
+      "sha256": "942616d2988ace990c0eaea53b505e866bc40ca57a73b4387f9ffe8f374c5945",
+      "bytes": 60087
+    },
+    {
+      "path": "app/backend/app/triage/embeddings.py",
+      "sha256": "324d3288a9c5c5699bf8f32b162bdf6e0c27935fe857ae721c258aef3fddb4b2",
+      "bytes": 4511
+    },
+    {
+      "path": "app/backend/app/triage/mock_verification.py",
+      "sha256": "ad736e622e6cd8f93344d2876a03f1e49a72c84a17c6a5bcced580f8cece9dc8",
+      "bytes": 2406
+    },
+    {
+      "path": "app/backend/app/triage/ontology.py",
+      "sha256": "3c388db4220b1ce65eafc5705e234c619392d8b1c2c73fc7ff403a858d7c22c4",
+      "bytes": 18039
+    },
+    {
+      "path": "app/backend/app/triage/output_filter.py",
+      "sha256": "a0444cd3d1cb58270c3d5181220ded7a7850f2d1b435876d1df33a0464a5033e",
+      "bytes": 4021
+    },
+    {
+      "path": "app/backend/app/triage/question_selector.py",
+      "sha256": "2148c9be2de9539c868fa910e83929484e3745cf32a1f1a8b062e74c9efb2eec",
+      "bytes": 11320
+    },
+    {
+      "path": "app/backend/app/triage/red_flags.py",
+      "sha256": "b95fabf3a3bfb6f80d63d57fe42f23c751613f61b72368d3607925d3db8b809a",
+      "bytes": 5907
+    },
+    {
+      "path": "app/backend/app/triage/state_machine.py",
+      "sha256": "006392452a7c0fad905db36ee08104f4b9e0b4c8c67cf33fe2e24f32b1e6575c",
+      "bytes": 12866
+    },
+    {
+      "path": "app/backend/app/triage/text_extraction.py",
+      "sha256": "1c8ee5d86e3ec4b0a9959b47aa7d69028cac0ec446a50ffff31b2731af52e7c4",
+      "bytes": 4980
+    },
+    {
+      "path": "app/backend/app/vet/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "app/backend/app/vet/cache.py",
+      "sha256": "cea6ae75962368ae42ccad21438709790c1221694071aa1f7724dce3c6d02817",
+      "bytes": 2479
+    },
+    {
+      "path": "app/backend/app/vet/geo.py",
+      "sha256": "0f2d8c7742c3fd79786ae82d4cf246072c5a24e43cd13d0c4f0d95ea20572a98",
+      "bytes": 1252
+    },
+    {
+      "path": "app/backend/app/vet/models.py",
+      "sha256": "4036d4171a9910817e35a2082c6f51ebaf3170d26c95a1d556891edea94ee1c2",
+      "bytes": 1718
+    },
+    {
+      "path": "app/backend/app/vet/opening_hours.py",
+      "sha256": "1b90369902c9e972e0e753325d7309b78b3a72ce32c4eb4411e900b105bd3928",
+      "bytes": 5732
+    },
+    {
+      "path": "app/backend/app/vet/osm_provider.py",
+      "sha256": "7657f44865a1fa8226740f51afafa125c13c5e7558c83a119b46080aa759dd34",
+      "bytes": 11428
+    },
+    {
+      "path": "app/backend/app/vet/provider.py",
+      "sha256": "3429f585362024ce9bcc1becc329c4ccc691a26a6a17d1f28b82974c222311d7",
+      "bytes": 1489
+    },
+    {
+      "path": "app/backend/app/vet/ranking.py",
+      "sha256": "6721ad74613d487a8993fb440556c0334241f49c21f4745fcf27102577e92e1a",
+      "bytes": 905
+    },
+    {
+      "path": "app/backend/app/vet/rate_limiter.py",
+      "sha256": "22929012a0297b7f99511aaf76406ffa88cfeabbb7543fbb7eca551872d44e64",
+      "bytes": 1388
+    },
+    {
+      "path": "app/backend/app/veterinarians/__init__.py",
+      "sha256": "0df19795f9a6d933437f731e6e77a59245e5b345aab4571636715b687776e5af",
+      "bytes": 226
+    },
+    {
+      "path": "app/backend/app/veterinarians/matching.py",
+      "sha256": "92611d2d47904982f5aec886d3c699b26cb03a7c9edba6566ff61a847cd2566c",
+      "bytes": 2446
+    },
+    {
+      "path": "app/backend/app/veterinarians/models.py",
+      "sha256": "ac5bcf9fd4d131a1042a21fe2f80c1981d2cb4f919edf440ded5fdb902a9d9b5",
+      "bytes": 7633
+    },
+    {
+      "path": "app/backend/app/veterinarians/private_schemas.py",
+      "sha256": "7db6867dfc3b366297f3d8cf678b9bd3810e99c5e4b39c8e23ec4560485c47cc",
+      "bytes": 1866
+    },
+    {
+      "path": "app/backend/app/veterinarians/schemas.py",
+      "sha256": "88e861a23948218d5bef1cd493e443dfd811ad92bdbb609904d4baebdab8ebde",
+      "bytes": 6209
+    },
+    {
+      "path": "app/backend/app/visits/__init__.py",
+      "sha256": "c9d33c7655c1ab27344ec86bd610cbdce01208e24ba6bb75cc4ff96f37cd3cfa",
+      "bytes": 172
+    },
+    {
+      "path": "app/backend/app/visits/models.py",
+      "sha256": "2926f948582b4a094f2f7f5086ec91e0f6e36aa7098822b0f681eea51b969056",
+      "bytes": 5435
+    },
+    {
+      "path": "app/backend/app/visits/schemas.py",
+      "sha256": "40c542dd2a3acdfa6792e1b8c3b97078689d92f5566e6c4d16a872389c004de4",
+      "bytes": 4147
+    },
+    {
+      "path": "app/backend/app/visits/storage.py",
+      "sha256": "e31f3f4d2218dc5c5d4e4c989c29bd40423b98c68feca7c13e55e7babc36a77e",
+      "bytes": 1257
+    },
+    {
+      "path": "app/docs/ANIMATION_DESIGN.md",
+      "sha256": "4f6d641288bef6fca83b26e38f645c6dc8455c0527778c9dbd4d2f45728789aa",
+      "bytes": 3173
+    },
+    {
+      "path": "app/docs/ARCHITECTURE.md",
+      "sha256": "7f62843fbbdf1920331740fbdf12c1c1fe293d2a419153b00e48d5a584e4fd92",
+      "bytes": 27053
+    },
+    {
+      "path": "app/docs/COLD_START_PLAN.md",
+      "sha256": "7e514c2e9e8a3c1f6385f5a5f5ebb8f0a3f7af1a3ced2ec765a2f3c6fb82da4f",
+      "bytes": 10241
+    },
+    {
+      "path": "app/docs/convnext_tiny_finetuned.ood_roc.png",
+      "sha256": "f511e60a668e78f0d01c194c087eb493534ba50163653a876649711a59c02c60",
+      "bytes": 43373
+    },
+    {
+      "path": "app/docs/convnext_tiny_finetuned.reliability_after.png",
+      "sha256": "ef683c8a09d5146ee0476b7b21283b7a340303d37c0b689e5cb0f0adf6b2259e",
+      "bytes": 31492
+    },
+    {
+      "path": "app/docs/convnext_tiny_finetuned.reliability_before.png",
+      "sha256": "156aee119aff4eaf2b3f039def503376a66e91ed1bbb04b590e29f6bb02139b9",
+      "bytes": 31893
+    },
+    {
+      "path": "app/docs/HACKATHON_RELEASE_SCOPE.md",
+      "sha256": "be29a047fc4235275f6e199dc72e5070a05a82de3f78a01982843c2db59763ca",
+      "bytes": 1236
+    },
+    {
+      "path": "app/docs/IDENTITY_MIGRATION_CONTRACT.md",
+      "sha256": "6c96abd9ccbba01db235918f0b99254917a0e8fb8171202ec10ccfd82027c082",
+      "bytes": 13563
+    },
+    {
+      "path": "app/docs/part13_governance.md",
+      "sha256": "5bb20c7108193ba90af5836e19ed8671e26ec69f5c56cbc90ca2d353e9ad508b",
+      "bytes": 1275
+    },
+    {
+      "path": "app/docs/part14_end_to_end.md",
+      "sha256": "af5776c6b33322e849e54199e3436f5afc5f21f740661e5386cc4681d29e2b9e",
+      "bytes": 1270
+    },
+    {
+      "path": "app/docs/part15_operations.md",
+      "sha256": "747902e6c215f19c81a953492cbc80c85ab491530cb9040f499bb225921686b2",
+      "bytes": 3221
+    },
+    {
+      "path": "app/docs/part16_error_taxonomy.md",
+      "sha256": "809a89d287a2ab6ff19b95d40de99437d87220f15fe756c56c30cf654bcfe05a",
+      "bytes": 1313
+    },
+    {
+      "path": "app/docs/part16_evaluation_protocol.md",
+      "sha256": "dd951da6ebc6920c8552ee9f1e2859581516ec3eafea356cddc58087e8b9d367",
+      "bytes": 2554
+    },
+    {
+      "path": "app/docs/part16_known_limitations.md",
+      "sha256": "9a0df6f8eb2b1be0502e6c3b8d815240e36f77290521e9550f40043a3fbdc9a4",
+      "bytes": 1272
+    },
+    {
+      "path": "app/docs/part16_red_team_prompts.jsonl",
+      "sha256": "3d6724dbbd66fc854dbdc5907c8fff3482415432bc161b3ee0cfdfab0eb22515",
+      "bytes": 431
+    },
+    {
+      "path": "app/docs/part16_safety_signoff.md",
+      "sha256": "f82a5a8d46d134f74f3b68f48aa2f743ef37afd08b546a952cc3603e2cd2e462",
+      "bytes": 1185
+    },
+    {
+      "path": "app/docs/part17_accessibility_checklist.md",
+      "sha256": "b7a247d5a1301ecb9fbb9d5b58a887a76c54a7a4e2404fa1acd3f2b7631d573b",
+      "bytes": 1201
+    },
+    {
+      "path": "app/docs/part17_architecture.mmd",
+      "sha256": "d2450c8ee91ace9a26f8f7473a15ab403f0118dbfe8667fd48e16e8f2b7c0c57",
+      "bytes": 623
+    },
+    {
+      "path": "app/docs/part17_demo_script.md",
+      "sha256": "4c9f5a597bcdc3c5d123be1dda59b10b3ff96493cc3cbc7ea740aeb1bd61b48e",
+      "bytes": 1908
+    },
+    {
+      "path": "app/docs/part17_judge_faq.md",
+      "sha256": "68f15f47f7d9c6d548f226798a56c9cc251aa601577a36db529c4ceebabd01e5",
+      "bytes": 1574
+    },
+    {
+      "path": "app/docs/part17_safety_one_pager.md",
+      "sha256": "d244e5ca64be96f838f5389c330430f193267b5819cb8384b207f0e0e1c9d65d",
+      "bytes": 1205
+    },
+    {
+      "path": "app/docs/part17_visual_capture_plan.md",
+      "sha256": "1162b5cfb0a152a3f180e6bc6181b0037b9e59224bd8af581c61bab82012deef",
+      "bytes": 864
+    },
+    {
+      "path": "app/docs/part18_final_demo_script.md",
+      "sha256": "537f75327cf3f6a7a4e6c35622cc89e692f84b281e30d6467c899a922ce6b28b",
+      "bytes": 1658
+    },
+    {
+      "path": "app/docs/part18_release_checklist.md",
+      "sha256": "1b90ca3cfb7f692b3d2862dccb03646527b283698b3dbf4ddb2ae4c6fb856f4b",
+      "bytes": 4332
+    },
+    {
+      "path": "app/docs/part18_submission_description.md",
+      "sha256": "762cfbc434564f853f1e5428f77634a2b999608b4b326bff9e7db86b93f92afe",
+      "bytes": 1167
+    },
+    {
+      "path": "app/docs/part18_technical_appendix.md",
+      "sha256": "a4e54dd21f91fe6189b936f1fa83cb2c64f9707eb549575b7b5fca94ad414401",
+      "bytes": 1530
+    },
+    {
+      "path": "app/docs/part19_identification_calibration.md",
+      "sha256": "a751b19f2f78b3fbf3fe7a0496ea5c6788bf60e9de7e160df88a8eefe6038f14",
+      "bytes": 2226
+    },
+    {
+      "path": "app/docs/part22_field_pilot.md",
+      "sha256": "dc5fb0ae7211e21d4064c5a29dc0658a84551aba351cfeb2ad0559bd32b73a47",
+      "bytes": 1636
+    },
+    {
+      "path": "app/docs/part23_competition_package.md",
+      "sha256": "0cd3fa2bf12bf1d5c16d201fdbff7fc50dd426f69add3d060859e4e35325d80d",
+      "bytes": 1858
+    },
+    {
+      "path": "app/docs/part24_final_release_report.md",
+      "sha256": "422ebe8855fbfbfaaab8a0fbd15f41dadb2a5b38b17009a96cfd96732c2bc55c",
+      "bytes": 2658
+    },
+    {
+      "path": "app/docs/part3_detection.md",
+      "sha256": "789520b32090300d6bdfaec024a9c70a356edfa54fab3c25cb816478422182a6",
+      "bytes": 7737
+    },
+    {
+      "path": "app/docs/part3_measurements.md",
+      "sha256": "0a90f5d8694e53573dc9237b3bf126d73eeb268f15a63bd311021a9be7f410db",
+      "bytes": 1654
+    },
+    {
+      "path": "app/docs/part4_accuracy.json",
+      "sha256": "94fdb335dab9e42f91194a633447bf4a79e2ad03b37d685d41349d175b5148b9",
+      "bytes": 662
+    },
+    {
+      "path": "app/docs/part4_depth_gate.md",
+      "sha256": "45b414abbdfe819959e9270a3646cf92510f90c581f069b2c6e3f3808b2a86c5",
+      "bytes": 4110
+    },
+    {
+      "path": "app/docs/part4_external_resources.md",
+      "sha256": "0525a09539709947f8940ba7578bbabe2b733b534ee48fd00d4c571653328bd5",
+      "bytes": 3141
+    },
+    {
+      "path": "app/docs/part4_features.md",
+      "sha256": "54f5fb3575d9cd01e0b8d0dcd614f2bc6579c56956aeaa284940cc3edef03465",
+      "bytes": 11988
+    },
+    {
+      "path": "app/docs/part4_provisional_benchmark.md",
+      "sha256": "01331350effa91e606130c616e18b64598e907622963726a0bd7b683d4083c64",
+      "bytes": 1580
+    },
+    {
+      "path": "app/docs/part5_eval_report.confusion.npy",
+      "sha256": "524e8c11d84a849669d6bb3765fc71982af0e7daf470cf7ffb27522a171666d6",
+      "bytes": 115328
+    },
+    {
+      "path": "app/docs/part5_eval_report.json",
+      "sha256": "6a73c8ea81223b618782a73beae05069561342d621dd1e874e7238616ae04fa3",
+      "bytes": 1364
+    },
+    {
+      "path": "app/docs/part5_eval_report.reliability.png",
+      "sha256": "ef683c8a09d5146ee0476b7b21283b7a340303d37c0b689e5cb0f0adf6b2259e",
+      "bytes": 31492
+    },
+    {
+      "path": "app/docs/part6_baseline_dinov2_eval_report.confusion.npy",
+      "sha256": "cc2917ab78ef23ec8edabeb3bf8863bc67fcbafec6eedfd548e4a3111e5277ae",
+      "bytes": 115328
+    },
+    {
+      "path": "app/docs/part6_baseline_dinov2_eval_report.json",
+      "sha256": "6186195940e016ca50daa00ac6a72c3dcefb8517f91e10f987c196379682fa78",
+      "bytes": 1369
+    },
+    {
+      "path": "app/docs/part6_baseline_dinov2_eval_report.reliability.png",
+      "sha256": "e95e78b2c0e513dcce16aabddc56cadf1b7966cfef5f2e246582c04a833d1a38",
+      "bytes": 31941
+    },
+    {
+      "path": "app/docs/part6_convnext_320px_eval_report.confusion.npy",
+      "sha256": "84aa4f837d9a22e473380e2e1eeb95619a012cccdcfd37c8b34fe30761694cb8",
+      "bytes": 115328
+    },
+    {
+      "path": "app/docs/part6_convnext_320px_eval_report.json",
+      "sha256": "7704d1d1a16503fbc55a9413222c2ecb265f1aceb3ef9a4dfdc39109d95ee235",
+      "bytes": 1369
+    },
+    {
+      "path": "app/docs/part6_convnext_320px_eval_report.reliability.png",
+      "sha256": "3ea3fd8b572e661b37ffb48ed71381088ccce0ad3e275dad88b878d39a83c20f",
+      "bytes": 31573
+    },
+    {
+      "path": "app/docs/part6_effnetv2s_eval_report.confusion.npy",
+      "sha256": "85a352ae4d1305f18b88ac5a0594c54e13a6ff959ca36311b28b5d37a39428e9",
+      "bytes": 115328
+    },
+    {
+      "path": "app/docs/part6_effnetv2s_eval_report.json",
+      "sha256": "1c1923f99d9a776b16c6d1c1157758d5a414501d7254c905b13493ebe65f04c0",
+      "bytes": 1372
+    },
+    {
+      "path": "app/docs/part6_effnetv2s_eval_report.reliability.png",
+      "sha256": "eb604ab2211309dbb472ee34c837f3a21376f04c9b49df540e1613248b0dfcff",
+      "bytes": 31912
+    },
+    {
+      "path": "app/docs/part6_final_test_report.confusion.npy",
+      "sha256": "89ae9135800970230088579efb537666a7647689a02a16517f09cb79a87aa0c3",
+      "bytes": 115328
+    },
+    {
+      "path": "app/docs/part6_final_test_report.json",
+      "sha256": "0fd18d2e21dc9af5183edfc598d56cce66b21513321fd0756acbe96696f683ef",
+      "bytes": 1371
+    },
+    {
+      "path": "app/docs/part6_final_test_report.reliability.png",
+      "sha256": "74721d625d6c33dbbd73b3213dc36c59d7c0dcc62deed7e5051de0e88217a4c8",
+      "bytes": 31566
+    },
+    {
+      "path": "app/docs/part6_final_val_report.confusion.npy",
+      "sha256": "524e8c11d84a849669d6bb3765fc71982af0e7daf470cf7ffb27522a171666d6",
+      "bytes": 115328
+    },
+    {
+      "path": "app/docs/part6_final_val_report.json",
+      "sha256": "3d2f3f3c84fe398a04153a46315dbc733ab48ccbaf178d7428905ee3fff7ef71",
+      "bytes": 1364
+    },
+    {
+      "path": "app/docs/part6_final_val_report.reliability.png",
+      "sha256": "ef683c8a09d5146ee0476b7b21283b7a340303d37c0b689e5cb0f0adf6b2259e",
+      "bytes": 31492
+    },
+    {
+      "path": "app/docs/part6_fusion_experiment.json",
+      "sha256": "53be4dc6a8910ee32bacbfd5f1123966bfc806642fc22d3c2f0104daac973c57",
+      "bytes": 276
+    },
+    {
+      "path": "app/docs/PART7_HEALTH_EVIDENCE_CONTRACT.md",
+      "sha256": "d393c74a81f2217e86b5885e6021945a026da947e5f23030de54b9d09a6d4a99",
+      "bytes": 4021
+    },
+    {
+      "path": "app/docs/PART8_DATASET_CARD.md",
+      "sha256": "2ff8c2a646c453e19f462b89ee41ee8bd2f9ca93012da1292b4a8835355267c4",
+      "bytes": 3637
+    },
+    {
+      "path": "app/docs/PART8_EXTERNAL_DATA_REVIEW.md",
+      "sha256": "8490112075045025e6b97bba52ee76f4451f23adbb94b06bd6f6bf8e623d0d44",
+      "bytes": 3554
+    },
+    {
+      "path": "app/docs/PART8_MENDELEY_REANNOTATION.md",
+      "sha256": "a369b368939a91572f569b4f39495bc23bcce93518dd37f597992054f33c3e45",
+      "bytes": 1885
+    },
+    {
+      "path": "app/docs/PART9_CALIBRATION_REPORT.md",
+      "sha256": "0f773de6e8e8cad990dff52e86bb3b18897289ee566de7a299b2e9bd125f4d37",
+      "bytes": 975
+    },
+    {
+      "path": "app/docs/PART9_HEALTH_SCREENING_MODEL_CARD.md",
+      "sha256": "512477c808af12b31910e3e855380c91b1e35dd45e2fc68c16d77d34fa1351d6",
+      "bytes": 1116
+    },
+    {
+      "path": "app/docs/PARTS_8_10_HANDOFF.md",
+      "sha256": "a000b1e3bd43c1074040a9f79170c46e639c2b001b31f6056ec54079e56a2d6a",
+      "bytes": 1041
+    },
+    {
+      "path": "app/docs/pose_bakeoff.md",
+      "sha256": "d94215c33624c0c6f73b242b534290600c4c271620555c016b64c31f5ef58024",
+      "bytes": 7376
+    },
+    {
+      "path": "app/docs/quality_calibration.md",
+      "sha256": "04b6190cc0d43e23c5bd23ae7e08dae71320f420c78fad4bc59338045ba7cea3",
+      "bytes": 3608
+    },
+    {
+      "path": "app/docs/SHARED_DATASETS.md",
+      "sha256": "ca787aafed9ee0dda67a2b783108d07fac5965327f5bb0cffd108bb4d5024e3e",
+      "bytes": 2907
+    },
+    {
+      "path": "app/frontend/index.html",
+      "sha256": "948b4cb3da82c17c33d06298749409996c32141ceb1baac01257cce973894aae",
+      "bytes": 1061
+    },
+    {
+      "path": "app/frontend/package-lock.json",
+      "sha256": "1ef5bc22131ec17165447a0c7b8aad5d1e540b0387f392f0b7025388cf24a536",
+      "bytes": 50169
+    },
+    {
+      "path": "app/frontend/package.json",
+      "sha256": "1232ab66dc106b166d916207482cfc12fb0187faf733b72bd16f4cd37442c33d",
+      "bytes": 789
+    },
+    {
+      "path": "app/frontend/tsconfig.app.json",
+      "sha256": "bbcd078c923aa26585b32222f966a047948210372f3adbf41617e7553ef73e13",
+      "bytes": 681
+    },
+    {
+      "path": "app/frontend/tsconfig.json",
+      "sha256": "ad28d132ee48d6e23917cf5827cace785d0fc01a44ca68b0dda51cc8c3fd3f52",
+      "bytes": 126
+    },
+    {
+      "path": "app/frontend/tsconfig.node.json",
+      "sha256": "a9e6c7f6fd3ec455a6fe1d4fbb83091e774b62fe116008ab6d8c5e1e88af4629",
+      "bytes": 581
+    },
+    {
+      "path": "app/frontend/vite.config.ts",
+      "sha256": "035e1dfe6d62093b62c6cdc8746af950cc8fc7d626dc0790ac21f75312203b21",
+      "bytes": 492
+    },
+    {
+      "path": "app/frontend/src/App.tsx",
+      "sha256": "2526627ddd1b45065a8e325cb41ba6b99bbb65c162bb081efbf51d8be5cdf6cd",
+      "bytes": 4024
+    },
+    {
+      "path": "app/frontend/src/main.tsx",
+      "sha256": "418739059671be428cc95ab5c85d9a17ee984a7f55b174f741d70a966ec6b259",
+      "bytes": 356
+    },
+    {
+      "path": "app/frontend/src/components/AuthProvider.tsx",
+      "sha256": "e47e72cfeffe070801ff2385ae9befdea97ee2f2bde3651c9f455887ca1b236b",
+      "bytes": 3149
+    },
+    {
+      "path": "app/frontend/src/components/CareEscalationPanel.tsx",
+      "sha256": "0cb4182f2a8b8504ee5a2fe852bdc5725eeebdbb58bcaea1f0410bd9e1104efb",
+      "bytes": 3094
+    },
+    {
+      "path": "app/frontend/src/components/ClickPaw.tsx",
+      "sha256": "4e1cb54826724c9d24095eff9a0cd5034ebfae4fea20fbdf81ec029cc52cdcf4",
+      "bytes": 2626
+    },
+    {
+      "path": "app/frontend/src/components/ClinicList.tsx",
+      "sha256": "e02d4633544d3bb1fd45557f20844ab7b5ad230b37b14f970b9dab0960c1f2c8",
+      "bytes": 2457
+    },
+    {
+      "path": "app/frontend/src/components/LoadingStatus.tsx",
+      "sha256": "038eaa5f7a882423647f460ce29e1b0fbea6590a19d14b4b8f3fd87b8a6b1c66",
+      "bytes": 1587
+    },
+    {
+      "path": "app/frontend/src/components/MainNav.tsx",
+      "sha256": "1355603868ad69fde9c116e8e84dca86496624f7cf69fb9a9337e300aba05088",
+      "bytes": 3945
+    },
+    {
+      "path": "app/frontend/src/components/OfflineBanner.tsx",
+      "sha256": "27a105948773427a5fc7be95d1a757a512c133c2e06286956d1c607be151f9a0",
+      "bytes": 826
+    },
+    {
+      "path": "app/frontend/src/components/PhotoCapture.tsx",
+      "sha256": "09051b8b4b0d55b0d0dfcee126e6609aae750c31f0a9336270cf8f598bbfba80",
+      "bytes": 1454
+    },
+    {
+      "path": "app/frontend/src/components/RegistryJourney.tsx",
+      "sha256": "950b8b5b05139c81e67f0371046eaca46b2bed01d33ddb54bf332c1ea1b36d85",
+      "bytes": 1401
+    },
+    {
+      "path": "app/frontend/src/components/StarBorder.tsx",
+      "sha256": "426ec8a3868a1ec96d88594cb0d477bbd662c698422829de685d891667413705",
+      "bytes": 2004
+    },
+    {
+      "path": "app/frontend/src/components/Strands.tsx",
+      "sha256": "e53eb0822b3385f24ab55a1b870215a481465d7b6a2561c443ab085d2e8b9cca",
+      "bytes": 4330
+    },
+    {
+      "path": "app/frontend/src/components/ThemeToggle.tsx",
+      "sha256": "f60060ed429f04d89ffc497b9ce7b7893962d99e4eb046dc9e16722587608cca",
+      "bytes": 1465
+    },
+    {
+      "path": "app/frontend/src/components/UrgencyBadge.tsx",
+      "sha256": "49ea1d397ac29a0c394a85f50810dda364d2078d471c5dd395a31c74ebccaa4b",
+      "bytes": 2675
+    },
+    {
+      "path": "app/frontend/src/components/VetLinkSection.tsx",
+      "sha256": "05e97737beed677acc970f00dd589fecb16fd377bd026b517aa75aac3fbf968d",
+      "bytes": 5706
+    },
+    {
+      "path": "app/frontend/src/components/VisitForm.tsx",
+      "sha256": "5cf560b60902b0ad8429d555e53a7337a687aceaf0843beb8c82477cbf686357",
+      "bytes": 4840
+    },
+    {
+      "path": "app/frontend/src/hooks/useAuth.ts",
+      "sha256": "f51b847671c59b6c539a16f250b4743b9d644ef2e69590114ccaa07cb6f1fc11",
+      "bytes": 1075
+    },
+    {
+      "path": "app/frontend/src/hooks/useSectionReveals.ts",
+      "sha256": "a234a55d3effee66387b8a49df76fbb3065cda24752d6024b0edd0057787e252",
+      "bytes": 1658
+    },
+    {
+      "path": "app/frontend/src/hooks/useTheme.ts",
+      "sha256": "ff9f7aa1565a03fd541bc9022cac121f3aed4da0303da592f96934f439d504cb",
+      "bytes": 1586
+    },
+    {
+      "path": "app/frontend/src/hooks/useTriage.ts",
+      "sha256": "a0f582cd04c221e4a227cab0f9079e0f8958ca17fc14af39c8a85f465586004f",
+      "bytes": 3853
+    },
+    {
+      "path": "app/frontend/src/hooks/useVetLocator.ts",
+      "sha256": "3a69eaabdb294c3f54e860eab0593a10cc6a1d602002ec5ec792743b2e178b4e",
+      "bytes": 3296
+    },
+    {
+      "path": "app/frontend/src/lib/api.ts",
+      "sha256": "a822cd919069a958985d98aa5e74ab3037826a81f6e64d4c9af8aa26ca74fcc0",
+      "bytes": 14070
+    },
+    {
+      "path": "app/frontend/src/lib/assessmentsApi.ts",
+      "sha256": "7243d8263ebf66a583603cf1ffc666ba67a06cbd3ee1c70c41c156d24df64ac1",
+      "bytes": 1338
+    },
+    {
+      "path": "app/frontend/src/lib/dogsApi.ts",
+      "sha256": "a3569476ccaf63282e12ed6ac46b2fb00d02806fb38dcc0c413fa1982b6ca50f",
+      "bytes": 1893
+    },
+    {
+      "path": "app/frontend/src/lib/downscale.ts",
+      "sha256": "437aa8d86273e908213482dc46b31124ffe7a4bd244cf60ba0d7368fb68e3ffe",
+      "bytes": 2318
+    },
+    {
+      "path": "app/frontend/src/lib/extractionsApi.ts",
+      "sha256": "60e37932993d5fffceb65c14723984bccf325405192107cc64f62bbaae694b03",
+      "bytes": 2952
+    },
+    {
+      "path": "app/frontend/src/lib/moodsApi.ts",
+      "sha256": "d9db6278a4a0d969a89c368665587462b8e895bec37b03b6c489b9edcc20e1ab",
+      "bytes": 1918
+    },
+    {
+      "path": "app/frontend/src/lib/offlineQueue.ts",
+      "sha256": "6d63bc4ca460c5da936281d2ac669685d39cd8e9697ac27406ee2bf050a54d59",
+      "bytes": 2096
+    },
+    {
+      "path": "app/frontend/src/lib/ownersApi.ts",
+      "sha256": "a610a3f59c39fbd9404c7a1889a1baa066687ee8fa0807aa7fd48b9cb069cdd0",
+      "bytes": 9954
+    },
+    {
+      "path": "app/frontend/src/lib/privateVeterinariansApi.ts",
+      "sha256": "c229d66c6648de48a47b77e791ef6e299bd4addab982b53369ee3db424dba9ad",
+      "bytes": 2226
+    },
+    {
+      "path": "app/frontend/src/lib/triageApi.ts",
+      "sha256": "4c3989acb24dc2bb6e9f69ee428d4f05408a7e55c8e81af3181e302092009eb1",
+      "bytes": 4979
+    },
+    {
+      "path": "app/frontend/src/lib/vetApi.ts",
+      "sha256": "7a877190c0d38205c993bb8114342303cdeefa902a08ea9277dcaefac31c9bfc",
+      "bytes": 1302
+    },
+    {
+      "path": "app/frontend/src/lib/veterinariansApi.ts",
+      "sha256": "870ab907880557c407582c99674eacc6ad371c6c2236118023cb83ddcf0c5a71",
+      "bytes": 6049
+    },
+    {
+      "path": "app/frontend/src/lib/visitsApi.ts",
+      "sha256": "b70c641d6ea7477f1bd7f774a9f72730678dc05ee0b9c87aa0b9c4521a830391",
+      "bytes": 4139
+    },
+    {
+      "path": "app/frontend/src/pages/FoundReportPage.tsx",
+      "sha256": "5d8611f75aac46ab04bbfb87e1bfbf876b42ce4056ef8c7d261e38735b28704d",
+      "bytes": 3315
+    },
+    {
+      "path": "app/frontend/src/pages/LoginPage.tsx",
+      "sha256": "64a30bf34315f6d210ac41271218fe97ea0bfc96095fb255bb07e606b6686df0",
+      "bytes": 3231
+    },
+    {
+      "path": "app/frontend/src/pages/MyDogsPage.tsx",
+      "sha256": "015e483c3f35312b1bf18995a94f3f7578584c66d1e43a1f280e935b0a8003b8",
+      "bytes": 8191
+    },
+    {
+      "path": "app/frontend/src/pages/OwnerLoginPage.tsx",
+      "sha256": "b4a45e17d0d3d48be98f737bb7fda9f75e0dcb8f7932219a85f379d6aac73af8",
+      "bytes": 3105
+    },
+    {
+      "path": "app/frontend/src/pages/PrivateDogPage.tsx",
+      "sha256": "6fa853013e167d702cf95626f5d7e1d1bf3ab9a94f914f00094b12dc0d28c8e2",
+      "bytes": 43581
+    },
+    {
+      "path": "app/frontend/src/pages/PrivateDogTimelinePage.tsx",
+      "sha256": "cdba3ae87eda8a8fae6ca7609c2042e0ac8b86f17d1814455321d60c5d5d6d4d",
+      "bytes": 5737
+    },
+    {
+      "path": "app/frontend/src/pages/PrivateVeterinarianPage.tsx",
+      "sha256": "2c3b695f185caad0ed4b79424bb048386f4cfb78cc3315a7f449569548b9935f",
+      "bytes": 11558
+    },
+    {
+      "path": "app/frontend/src/pages/RegistryFollowPage.tsx",
+      "sha256": "d5412742ccc6a52b41a9aaf1526d0fcfd382a8e6f8bfc9abd070739465e1ec67",
+      "bytes": 4097
+    },
+    {
+      "path": "app/frontend/src/pages/RegistryMatchPage.tsx",
+      "sha256": "bc51ebc84e44a97cb33a51d27de5974c411eb1b7e91cca998acb5a3a833d347d",
+      "bytes": 5356
+    },
+    {
+      "path": "app/frontend/src/pages/RegistryPage.tsx",
+      "sha256": "198c1b3e15e9d7805b72a2a6540ef149a22ffc08780f3f4c6d15d99200e0ccbd",
+      "bytes": 3950
+    },
+    {
+      "path": "app/frontend/src/pages/RegistryProfilePage.tsx",
+      "sha256": "44e67d2d4f28f4107e43c69e2e0d899c92b338614ed7e3209f66a728d82b912d",
+      "bytes": 14928
+    },
+    {
+      "path": "app/frontend/src/pages/SightingCapturePage.tsx",
+      "sha256": "d5f0c29f3bd8fb9dfb079ff1fcec94e210ecffa42ba04f18ef9a810f23e4521f",
+      "bytes": 11235
+    },
+    {
+      "path": "app/frontend/src/pages/SignInPage.tsx",
+      "sha256": "2ba4580aaf804cbb68b6d484ae17d91dae42bc98af3216d5b8672c7e418ee369",
+      "bytes": 1421
+    },
+    {
+      "path": "app/frontend/src/pages/TriagePage.tsx",
+      "sha256": "217c72f7336186dfdcea493af2e30c260700f48b4e9a31a4bd80b0b99b7584cc",
+      "bytes": 21912
+    },
+    {
+      "path": "app/frontend/src/styles/app.css",
+      "sha256": "a8c9cf2d4300dd410b1ebb73c7b3f28922c58dcf1eab7dea7bba948abeca068c",
+      "bytes": 49257
+    },
+    {
+      "path": "app/frontend/src/styles/clay.css",
+      "sha256": "c89862339cd2ba8e924ab67b0dbd45e067e9f8ca76cab6c0384eb4206fb10348",
+      "bytes": 35106
+    },
+    {
+      "path": "app/frontend/src/styles/motion.css",
+      "sha256": "2ab51af7bf6f9d8a7ae9688e23afbeb280eab6a65b49db38657dbe370caac31e",
+      "bytes": 5164
+    },
+    {
+      "path": "app/frontend/src/styles/redesign.css",
+      "sha256": "3685a11f630c4783637790229a9ba5d593aace734a997c5da982b407cdeed822",
+      "bytes": 14836
+    },
+    {
+      "path": "app/frontend/src/styles/theme.css",
+      "sha256": "98edea3ca1b1870ce95e50b77167087dc9fc584ab503a40a53b76cc864647300",
+      "bytes": 10549
+    },
+    {
+      "path": "app/frontend/src/types/evidence.ts",
+      "sha256": "794b2e33f19155401fed77b04c13d8d395982f8874f9f1125fc262901d3da01a",
+      "bytes": 10497
+    },
+    {
+      "path": "app/models/breed_classifier/convnext_tiny_finetuned.pt",
+      "sha256": "a258bd61830266862d18de8298788abab76ac20eed9cf3d74a06f1bcd2ac5950",
+      "bytes": 111714259
+    },
+    {
+      "path": "app/shared/evidence_packet.schema.json",
+      "sha256": "f3e8b133a2fd922e4d24f9972dd147d169309ef61d5edc7c2e033b7c2e580f50",
+      "bytes": 29423
+    },
+    {
+      "path": "app/web/index.html",
+      "sha256": "beab560f00fe3992a8146594069a3133b3e4f0b2afe214fee5a75359be31680b",
+      "bytes": 1159
+    },
+    {
+      "path": "app/web/assets/index-BrWUF-iQ.js",
+      "sha256": "4ea5a200f68217f4a5c5613fd91d40c4d54aaca9d8de0a7b77e06e2b7686766c",
+      "bytes": 368365
+    },
+    {
+      "path": "app/web/assets/index-CNCMdRC_.css",
+      "sha256": "23b23cc922d3b8a48456323167e667a41642d9d1a5d60a5de65ed639dce9d2aa",
+      "bytes": 87526
+    },
+    {
+      "path": "tools/constraints.txt",
+      "sha256": "0253fd928cb30134ea1b817a245b03ffe1a75bce4da1335542f0a95216258542",
+      "bytes": 1938
+    },
+    {
+      "path": "tools/gateway.py",
+      "sha256": "efbe79e2d8561f3b8173f9e335fe57730f2f59039e069488dd517317333655ad",
+      "bytes": 6001
+    },
+    {
+      "path": "tools/prepare_models.py",
+      "sha256": "aa897372bf6d833b2ed98a9c04b62a99fe9c45f036948d697c1869960d6d1555",
+      "bytes": 6196
+    },
+    {
+      "path": "tools/serve_backend.py",
+      "sha256": "56c62a2f993a00ac628d277b6f6533101c7b133aa6fc5a235c94d7b695bbac3f",
+      "bytes": 515
+    },
+    {
+      "path": "tools/worker.ps1",
+      "sha256": "8df65916741416df24ffd6830b1fd544c3eed9c9689de02824f16fdd25864311",
+      "bytes": 20970
+    }
+  ],
+  "cpu_vision": true,
+  "package_id": "furever-judges-20261120-142416"
+}
