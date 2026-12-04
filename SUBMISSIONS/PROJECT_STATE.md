@@ -1,5 +1,10 @@
 # Judge publication handoff — 2026-11-20
 
+## Update v1.0.1 — 2026-12-04
+
+- Main now includes the verified mobile navigation and care-flow refresh at commit `07a3add`: menu symbols, shorter photo-identification copy, emergency-first sighting capture, Pet Dog login entry, and compact icon shortcuts for long Pet Dog profiles.
+- The Windows judge package was rebuilt from that main commit and its isolated package checks passed before publication. Release `hackathon-submission-v1.0.1` replaces the README download target while keeping v1.0.0 available as a rollback.
+
 - Repository: `vaishnavirajendra20/Furever`; visibility remains private at the user's request. It can be made public later. Judges need repository access while it remains private.
 - Clean submission branch: `submission`. It has an independent root commit and contains only judge instructions and submission source/assets. It is not merged into `main`, and it is not the default branch.
 - Published release: **Furever — Hackathon Submission**, tag `hackathon-submission-v1.0.0`, created from the submission branch. Assets: `Furever-Judges-Windows.zip` and `SHA256SUMS.txt`. GitHub's server-side SHA-256 digests and sizes were checked against the local files before publication.

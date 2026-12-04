@@ -1,4 +1,4 @@
-# Furever — Hackathon Submission
+# Furever — Hackathon Submission v1.0.1
 
 Download **Furever-Judges-Windows.zip** below. Extract the whole ZIP, run **Setup.exe** once, then **Run Furever.exe**. Use **Stop Furever.exe** to shut down the services started by the package.
 
@@ -14,5 +14,7 @@ No author accounts, private dog photos, medical records, or local account databa
 
 - [Judge instructions and submission source](https://github.com/vaishnavirajendra20/Furever/tree/submission)
 - [Full development project](https://github.com/vaishnavirajendra20/Furever/tree/main)
+
+This update adds the cleaner mobile menu symbols, shorter photo-identification copy, an emergency-first sighting path with camera capture, a Pet Dog login entry point, and icon shortcuts across long private Pet Dog profiles.
 
 This repository is private; access is required for its release downloads until the owner changes visibility.

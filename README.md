@@ -4,7 +4,7 @@ Furever brings together a shared street-dog registry, photo identification, Pet 
 
 ## Judges: start here
 
-**[Download the Windows setup package](https://github.com/vaishnavirajendra20/Furever/releases/download/hackathon-submission-v1.0.0/Furever-Judges-Windows.zip)** · **[Release page](https://github.com/vaishnavirajendra20/Furever/releases/tag/hackathon-submission-v1.0.0)**
+**[Download the Windows setup package](https://github.com/vaishnavirajendra20/Furever/releases/download/hackathon-submission-v1.0.1/Furever-Judges-Windows.zip)** · **[Release page](https://github.com/vaishnavirajendra20/Furever/releases/tag/hackathon-submission-v1.0.1)**
 
 1. Download **Furever-Judges-Windows.zip** from the release's Assets section. GitHub's automatic “Source code” downloads are not the runnable package.
 2. Extract the complete ZIP into a writable folder.
