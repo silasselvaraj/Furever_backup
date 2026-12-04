@@ -101,6 +101,16 @@ function Port-Open([int]$Port) {
     try { $task=$client.ConnectAsync('127.0.0.1',$Port); return $task.Wait(700) -and $client.Connected }
     catch { return $false } finally { $client.Dispose() }
 }
+function Get-LanAddress {
+    try {
+        $routes=@(Get-NetRoute -AddressFamily IPv4 -DestinationPrefix '0.0.0.0/0' -ErrorAction Stop | Sort-Object RouteMetric)
+        foreach ($route in $routes) {
+            $address=Get-NetIPAddress -InterfaceIndex $route.InterfaceIndex -AddressFamily IPv4 -AddressState Preferred -ErrorAction SilentlyContinue | Select-Object -First 1
+            if ($address -and $address.IPAddress -notmatch '^127\.' -and $address.IPAddress -notmatch '^169\.254\.') { return $address.IPAddress }
+        }
+    } catch { }
+    return 'LAN-IP-not-detected'
+}
 function Wait-Ready([string]$Url,[string]$ExpectedInstance = '',[int]$Seconds = 120) {
     $deadline = [DateTime]::UtcNow.AddSeconds($Seconds)
     while ([DateTime]::UtcNow -lt $deadline) {
@@ -312,9 +322,10 @@ try {
         if (Port-Open 5173) {
             $probe=Json-Get 'http://127.0.0.1:5173/__furever_instance'
             if ($probe.instance -ne $instance) { throw 'Port 5173 belongs to another app or Furever copy. Stop that copy first.' }
-        } else { Start-Owned $python @((Join-Path $PSScriptRoot 'gateway.py'),'--web',(Join-Path $root 'app\web'),'--instance',$instance) $root 'website' }
+        } else { Start-Owned $python @((Join-Path $PSScriptRoot 'gateway.py'),'--web',(Join-Path $root 'app\web'),'--instance',$instance,'--host','0.0.0.0') $root 'website' }
         $null=Wait-Ready 'http://127.0.0.1:5173/__furever_instance' $instance
-        Say '@@READY|Furever is running. Your browser is opening. Use Stop Furever.exe when finished.'
+        $lan=Get-LanAddress
+        Say "@@READY|Furever is running. Laptop: http://localhost:5173 | Phone: http://$lan`:5173 | Use Stop Furever.exe when finished."
         Start-Process 'http://127.0.0.1:5173'
     }
     exit 0

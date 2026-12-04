@@ -1190,6 +1190,12 @@ only. New work must start at Part 1 and follow the ten parts in `PROJECT_PLAN.md
 - **Verification:** Packaged frontend typecheck/build and native launcher compilation passed. Four isolated package checks passed: archive/hash/privacy checks; SPA/deep-link/proxy/auth/binary-upload/live-event delivery; unreachable-backend error handling; actual packaged backend migrations, account creation, pet creation, passport opening, and anonymous-access rejection. Windows PowerShell 5.1 checks passed for paths with spaces/apostrophes, argument quoting, expected native failures, empty JSON arrays, automatic download/hash reuse, multiple owned process tracking, repeated Stop, and preservation of unrelated processes. Actual CPU detector, segmentation, pose, trained breed/identity inference, and OCR initialization passed using the existing model cache. Setup window was visually inspected.
 - **Boundary:** This is a locally verified distribution, not a clean Windows-machine installation certification. Existing cached model assets were used for vision verification; prerequisite downloads/installations on an entirely fresh PC still require a rehearsal. Health-image prediction remains abstaining. This work does not change the active plan's prototype/production boundary. Old submission artifacts were moved to a recoverable `tmp/submission-replaced-*` directory. No Git commit or push was performed.
 
+### Judge setup startup correction — 2026-11-20
+
+- Fixed the database URL initialization in both the packaging source and existing extracted submission. A single backslash was incorrectly passed as a regex pattern; literal string replacement now converts Windows path separators without regex escaping.
+- Expanded the Windows PowerShell 5.1 checks to execute the entire worker startup in an isolated folder, as well as the actual database URL assignment with spaces and an apostrophe in the installation path. Both passed, together with download and process-lifecycle checks. Previous function-only checks had missed the startup statements.
+- Refreshed the distributed worker checksum and ZIP without replacing or moving the existing extracted installation or its setup data. Package verification now also checks that the distributed worker exactly matches the tested source.
+
 ## Update procedure for every device
 
 Before starting work, check `git status` and read this file. After finishing a part, update

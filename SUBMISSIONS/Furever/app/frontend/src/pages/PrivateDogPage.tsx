@@ -275,7 +275,7 @@ export function PrivateDogPage() {
 
   return <div className="registry-page private-dog-page" data-editing={editing}>
     <nav className="pet-profile-shortcuts" aria-label="Pet profile sections">
-      {[['⌂', 'Details'], ['◎', 'Photos'], ['↺', 'Timeline'], ['✚', 'Care'], ['⏰', 'Reminders'], ['⌁', 'Missing']].map(([icon, label], index) => <button key={label} type="button" onClick={() => document.querySelectorAll<HTMLElement>('.private-dog-section')[index]?.scrollIntoView({ behavior: 'smooth', block: 'start' })}><span aria-hidden="true">{icon}</span><small>{label}</small></button>)}
+      {[['⌂', 'Details', '.pet-details-summary'], ['◎', 'Photos', '.private-photo-gallery'], ['↺', 'Timeline', '.pet-timeline-section'], ['✚', 'Care', '.pet-veterinary-section'], ['◒', 'Mood', '.mood-history-section']].map(([icon, label, selector]) => <button key={label} type="button" onClick={() => document.querySelector<HTMLElement>(selector)?.closest<HTMLElement>('.private-dog-section')?.scrollIntoView({ behavior: 'smooth', block: 'start' })}><span aria-hidden="true">{icon}</span><small>{label}</small></button>)}
     </nav>
     <LoadingStatus active={actionBusy} title="Saving your pet’s record" detail="Your changes are being saved. Please keep this page open." variant="inline" />
     {actionMessage && <p className="registry-message" role="status">{actionMessage}</p>}

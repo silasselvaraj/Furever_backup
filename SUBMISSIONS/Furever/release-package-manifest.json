@@ -8,8 +8,8 @@
     },
     {
       "path": "READ ME FIRST.txt",
-      "bytes": 2800,
-      "sha256": "fab292f5eff1b2f86ed25fc7a38cf6a783e2ee0325f439ce7306265f21a738d2"
+      "bytes": 3408,
+      "sha256": "0d59a44d407f68085292885c886f774a0b9ae3af0e2a4962b73d73278dbee9f9"
     },
     {
       "path": "Run Furever.exe",
@@ -1383,8 +1383,8 @@
     },
     {
       "path": "app/frontend/src/components/MainNav.tsx",
-      "bytes": 4114,
-      "sha256": "44b09b7ba0aa264890c0e25569f7766aae15c2a5eac0a1c32a6043d05c322d8a"
+      "bytes": 4113,
+      "sha256": "80bb54f3628129c46c86571610e76b7593e1cef59f6b93de135d38dd2d6e4828"
     },
     {
       "path": "app/frontend/src/components/OfflineBanner.tsx",
@@ -1393,8 +1393,8 @@
     },
     {
       "path": "app/frontend/src/components/PhotoCapture.tsx",
-      "bytes": 1454,
-      "sha256": "09051b8b4b0d55b0d0dfcee126e6609aae750c31f0a9336270cf8f598bbfba80"
+      "bytes": 3038,
+      "sha256": "5f112a502dbece644c5879abe7266e5b337513d7017858d108f2c17c74268412"
     },
     {
       "path": "app/frontend/src/components/RegistryJourney.tsx",
@@ -1533,8 +1533,8 @@
     },
     {
       "path": "app/frontend/src/pages/MyDogsPage.tsx",
-      "bytes": 8191,
-      "sha256": "015e483c3f35312b1bf18995a94f3f7578584c66d1e43a1f280e935b0a8003b8"
+      "bytes": 8023,
+      "sha256": "a28af2f1e98896308878dcf75eb4137ff27e836b6ece0008924348dfe3cdff73"
     },
     {
       "path": "app/frontend/src/pages/OwnerLoginPage.tsx",
@@ -1543,8 +1543,8 @@
     },
     {
       "path": "app/frontend/src/pages/PrivateDogPage.tsx",
-      "bytes": 44075,
-      "sha256": "aa0da4f6ae01b81cae303c955c7efc7792917b7de02567bd0cd46728898d8762"
+      "bytes": 44202,
+      "sha256": "257751a21580600bdd2ae57b6ef46b0e6aa56bdebfa153998b31fda28e067e37"
     },
     {
       "path": "app/frontend/src/pages/PrivateDogTimelinePage.tsx",
@@ -1598,8 +1598,8 @@
     },
     {
       "path": "app/frontend/src/styles/clay.css",
-      "bytes": 38380,
-      "sha256": "13369dfc92c3d840980d9e33f3d71b6484e23d31e579c9db1d6bd8e219fc85c3"
+      "bytes": 39250,
+      "sha256": "288d102f34d95ecf2bdcd551ecbc6b53fde1baec307a2645fa970aed2cb3fb35"
     },
     {
       "path": "app/frontend/src/styles/motion.css",
@@ -1638,13 +1638,13 @@
     },
     {
       "path": "app/web/assets/index-B_3Hh4cd.js",
-      "bytes": 370497,
-      "sha256": "1da701873db7ab2ea04a3a08609191aab51c84af6d850eb014a1df367d7b61ab"
+      "bytes": 371534,
+      "sha256": "176e36970321ab699970e9dbcc7ef8768ce4d48d3bbc0aece83658307c39a89d"
     },
     {
       "path": "app/web/assets/index-D3jyHXnH.css",
-      "bytes": 89993,
-      "sha256": "ed2a03d74ef4369a45720b23300e09f12f613b8e931fbb7905b9920c1dae195f"
+      "bytes": 90727,
+      "sha256": "f07ef091d419c86f2a81f1d4140bb0b384864d6e2f1a51cd22ec772c4c444302"
     },
     {
       "path": "tools/constraints.txt",
@@ -1653,8 +1653,8 @@
     },
     {
       "path": "tools/gateway.py",
-      "bytes": 6001,
-      "sha256": "efbe79e2d8561f3b8173f9e335fe57730f2f59039e069488dd517317333655ad"
+      "bytes": 6042,
+      "sha256": "0cc538c1a9658f88d8e9a576e5ceae021999af3807b6ffd9c86e2022471b0051"
     },
     {
       "path": "tools/prepare_models.py",
@@ -1668,8 +1668,8 @@
     },
     {
       "path": "tools/worker.ps1",
-      "bytes": 21296,
-      "sha256": "d15fef6c10a2ff952c606c4850c35151e1a39db2f27cdf8716f83b2fab1bad49"
+      "bytes": 21972,
+      "sha256": "3864f1351a8389c9b7fa8731e1875f4253bb18002a23c3b548f8157a9f8699b5"
     }
   ],
   "package_id": "furever-judges-20261204-185206",

@@ -147,16 +147,17 @@ if __name__ == "__main__":
     p = argparse.ArgumentParser()
     p.add_argument("--web", type=Path, required=True)
     p.add_argument("--instance", required=True)
+    p.add_argument("--host", default="0.0.0.0")
     p.add_argument("--port", type=int, default=5173)
     p.add_argument("--backend-port", type=int, default=8000)
     a = p.parse_args()
     if not (a.web / "index.html").is_file():
         raise SystemExit("Prebuilt website is missing; extract the whole ZIP again.")
     server = ThreadingHTTPServer(
-        ("127.0.0.1", a.port), handler_for(a.web, a.backend_port, a.instance)
+        (a.host, a.port), handler_for(a.web, a.backend_port, a.instance)
     )
     server.daemon_threads = True
-    print("Furever website ready on http://127.0.0.1:" + str(a.port), flush=True)
+    print("Furever website ready on " + a.host + ":" + str(a.port), flush=True)
     try:
         server.serve_forever()
     except KeyboardInterrupt:

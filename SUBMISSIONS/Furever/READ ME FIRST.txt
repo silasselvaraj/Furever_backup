@@ -4,6 +4,8 @@ FUREVER - WINDOWS JUDGE PACKAGE
 2. Double-click Setup.exe. Keep its window open while it installs and downloads.
 3. When it says preparation finished, double-click Run Furever.exe.
 4. The browser opens automatically. Create a demo account and start using Furever.
+   The Run window also prints a Phone address such as http://192.168.x.x:5173.
+   Open that address on a phone connected to the same trusted private Wi-Fi network.
 5. Double-click Stop Furever.exe when finished.
 
 No PowerShell commands, Node.js installation, manual model transfers or frontend build
@@ -29,6 +31,12 @@ The original author's accounts, private photos and medical records are not inclu
 Run/Stop identify processes belonging to this folder and leave unrelated services alone.
 If another development copy occupies ports 8000 or 5173, stop that copy first.
 Closing the website tab does not shut down its servers; use Stop Furever.exe.
+
+LAN safety: the frontend listens on the laptop's network interface at port 5173, while
+FastAPI remains private on 127.0.0.1:8000 and is reached through the frontend proxy.
+This package does not create firewall rules, expose the backend, configure port forwarding,
+or publish the app to the internet. If Windows Firewall blocks the phone, allow inbound
+TCP 5173 only for the Private network profile, after reviewing the Windows prompt.
 
 Try: public Registry -> search or identify a clear dog photo -> view a passport;
 Sign in -> Pet Dog account -> add a pet -> photo analysis -> timeline -> care assistant.

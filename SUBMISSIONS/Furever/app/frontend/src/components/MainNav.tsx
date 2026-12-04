@@ -48,7 +48,7 @@ export function MainNav() {
   }
 
   const links = account === "owner"
-    ? [...publicLinks, { to: "/my-dogs", label: "My Dogs", icon: "🐾" }]
+    ? [...publicLinks, { to: "/my-dogs", label: "My Dogs", icon: "◈" }]
     : account === "veterinarian"
       ? [...publicLinks, { to: "/veterinarian-portal", label: "Veterinarian workspace", icon: "✚" }]
       : [...publicLinks, { to: "/login", label: "Sign in", icon: "→" }];
